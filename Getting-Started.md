@@ -8,7 +8,7 @@ FROM balenalib/%%BALENA_MACHINE_NAME%%-debian
 
 WORKDIR /app/build
 
-RUN echo "%%BALENA_RELEASE_HASH%%" > %%BALENA_MACHINE_NAME%%-%%BALENA_ARCH%%-%%BALENA_RELEASE_HASH%%.txt
+RUN echo "%%BALENA_RELEASE_HASH%%" > %%BALENA_ARCH%%-%%BALENA_RELEASE_HASH%%.txt
 
 CMD ["sleep", "infinity"]
 ```
