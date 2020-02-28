@@ -2,8 +2,8 @@
 
 2. Install latest Rust
 
-3. Create a new `app` folder inside the repository and add a Dockerfile.template file with the following contents:
-```
+3. Create a new `app` folder inside the repository and add a `Dockerfile.template` file with the following contents:
+```dockerfile
 FROM balenalib/%%BALENA_MACHINE_NAME%%-debian
 
 WORKDIR /app/build
@@ -14,7 +14,7 @@ CMD ["sleep", "infinity"]
 ```
 
 4. Create the following `crosser.ron` config file in the root of the repository:
-```
+```ron
 (
     token: "<API_TOKEN>",
     name: "crosser",
